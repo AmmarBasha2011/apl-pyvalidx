@@ -1,20 +1,20 @@
 {
-  "name": "pyvalidx",
-  "package": "pyvalidx",
-  "version": "1.0.0",
-  "title": "مكتبة pyvalidx للغة APL",
-  "description": "مكتبة pyvalidx للغة APL. كلمات عربية للغة APL تلف حزمة pyvalidx.",
-  "entry": "pyvalidx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyvalidx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyvalidx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyvalidx"
+ "name": "pyvalidx",
+ "package": "pyvalidx",
+ "version": "1.0.0",
+ "title": "مكتبة pyvalidx للغة APL",
+ "description": "التحقق من حقول البيانات بأسماء عربية: الأنواع والتواريخ والنماذج.",
+ "entry": "pyvalidx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyvalidx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyvalidx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyvalidx"
 }
